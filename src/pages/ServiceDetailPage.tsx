@@ -46,9 +46,7 @@ export function ServiceDetailPage() {
               <h1 className="text-4xl md:text-5xl font-bold text-white dark:text-white text-slate-900">
                 {service.title}
               </h1>
-              <p className="text-xl text-cyan-400 dark:text-cyan-400 text-cyan-600 mt-2">
-                {service.startingPrice}
-              </p>
+             
             </div>
           </div>
           <p className="text-xl text-cyan-100 dark:text-cyan-100 text-slate-700">
@@ -56,19 +54,7 @@ export function ServiceDetailPage() {
           </p>
         </div>
 
-        {service.overview.images && (
-          <div className="grid md:grid-cols-3 gap-4 mb-12">
-            {service.overview.images.map((image, index) => (
-              <img
-                key={index}
-                src={image}
-                alt={`${service.title} ${index + 1}`}
-                className="w-full h-64 object-cover rounded-xl"
-              />
-            ))}
-          </div>
-        )}
-
+     
         <div className="grid lg:grid-cols-3 gap-8 mb-12">
           <div className="lg:col-span-2 space-y-8">
             <section>
